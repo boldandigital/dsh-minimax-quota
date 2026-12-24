@@ -4,8 +4,8 @@
   "version": "0.2.4",
   "license": "MIT",
   "author": {
-    "name": "boldandigital",
-    "url": "https://github.com/boldandigital"
+    "name": "Bold and Digital",
+    "url": "https://boldandigital.com"
   },
   "type": "module",
   "main": "lib/index.js",
@@ -56,7 +56,7 @@
     "node": ">=22.0.0",
     "dsh": ">=0.2.2-rc.3"
   },
-  "homepage": "https://github.com/boldandigital/dsh-minimax-quota#readme",
+  "homepage": "https://hostsalt.com",
   "bugs": {
     "url": "https://github.com/boldandigital/dsh-minimax-quota/issues"
   }

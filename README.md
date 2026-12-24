@@ -142,3 +142,7 @@ https://boldandigital.github.io/dsh-plugin-index/index.json
 
 The index is rebuilt from the npm registry every morning, so it never points
 at a version the registry does not have.
+
+---
+
+Built by [Bold and Digital](https://boldandigital.com) and [HostSalt](https://hostsalt.com). If you like this project, please give it a star on GitHub.
